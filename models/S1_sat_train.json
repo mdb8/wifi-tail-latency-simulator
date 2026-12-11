@@ -1,0 +1,427 @@
+{
+ "train_seconds": 87.31322921300011,
+ "episodes": 60,
+ "run_s": 30.0,
+ "history": [
+  {
+   "episode": 0,
+   "mean_reward": -1.5409720160745723,
+   "mean_bo_ratio": 4.427647523575232,
+   "lambda": 0.0,
+   "eps": 0.5526834771623851
+  },
+  {
+   "episode": 1,
+   "mean_reward": -0.943991781149193,
+   "mean_bo_ratio": 1.5843622245178606,
+   "lambda": 0.0,
+   "eps": 0.30545902592830454
+  },
+  {
+   "episode": 2,
+   "mean_reward": -0.7728112408058,
+   "mean_bo_ratio": 0.7337356711543546,
+   "lambda": 0.0,
+   "eps": 0.16882215658069055
+  },
+  {
+   "episode": 3,
+   "mean_reward": -0.6347219993476284,
+   "mean_bo_ratio": 0.36678760775287184,
+   "lambda": 0.0,
+   "eps": 0.09330521652106873
+  },
+  {
+   "episode": 4,
+   "mean_reward": -0.2919630204907002,
+   "mean_bo_ratio": 0.22054584708467523,
+   "lambda": 0.0,
+   "eps": 0.05156825150425347
+  },
+  {
+   "episode": 5,
+   "mean_reward": -0.3514359932142669,
+   "mean_bo_ratio": 0.13276671446532412,
+   "lambda": 0.0,
+   "eps": 0.028500920552555174
+  },
+  {
+   "episode": 6,
+   "mean_reward": -0.4262244202407137,
+   "mean_bo_ratio": 0.08986572264622034,
+   "lambda": 0.0,
+   "eps": 0.015751987873315085
+  },
+  {
+   "episode": 7,
+   "mean_reward": -0.2811053702093849,
+   "mean_bo_ratio": 0.07262040568801753,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 8,
+   "mean_reward": -0.2659641930087682,
+   "mean_bo_ratio": 0.07784960404037228,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 9,
+   "mean_reward": -0.3148399469327181,
+   "mean_bo_ratio": 0.07433440987436025,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 10,
+   "mean_reward": -0.07180493078964534,
+   "mean_bo_ratio": 0.07588469367638583,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 11,
+   "mean_reward": -0.2722084956392228,
+   "mean_bo_ratio": 0.0926753787545883,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 12,
+   "mean_reward": -0.21344520765666586,
+   "mean_bo_ratio": 0.1001776714919712,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 13,
+   "mean_reward": -0.4205775345035252,
+   "mean_bo_ratio": 0.6797644132703927,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 14,
+   "mean_reward": -0.30697558524433016,
+   "mean_bo_ratio": 0.1347743873992158,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 15,
+   "mean_reward": -0.4160786635251213,
+   "mean_bo_ratio": 0.09308842126249485,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 16,
+   "mean_reward": -0.3898137180307252,
+   "mean_bo_ratio": 0.08025924040729766,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 17,
+   "mean_reward": -0.27166735260429403,
+   "mean_bo_ratio": 0.08220239078729304,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 18,
+   "mean_reward": -0.372747701952923,
+   "mean_bo_ratio": 0.10532233711908266,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 19,
+   "mean_reward": -0.37829387514763496,
+   "mean_bo_ratio": 0.0796898199093934,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 20,
+   "mean_reward": -0.298881250796817,
+   "mean_bo_ratio": 0.07966414741239748,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 21,
+   "mean_reward": -0.3424383333708944,
+   "mean_bo_ratio": 0.11879901582401997,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 22,
+   "mean_reward": -0.3276450225921003,
+   "mean_bo_ratio": 0.08909535829575614,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 23,
+   "mean_reward": -0.35304312714916536,
+   "mean_bo_ratio": 0.08520517501778752,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 24,
+   "mean_reward": -0.3333318516834433,
+   "mean_bo_ratio": 0.07334872154519373,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 25,
+   "mean_reward": -0.32432393775371465,
+   "mean_bo_ratio": 0.09331873961058218,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 26,
+   "mean_reward": -0.3219908669491975,
+   "mean_bo_ratio": 0.8710860678887844,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 27,
+   "mean_reward": -0.24581462306278257,
+   "mean_bo_ratio": 0.07511464766437206,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 28,
+   "mean_reward": -0.34001299748840774,
+   "mean_bo_ratio": 0.08466267751415836,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 29,
+   "mean_reward": -0.2758009270944651,
+   "mean_bo_ratio": 0.08843388855792583,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 30,
+   "mean_reward": -0.34435517762304474,
+   "mean_bo_ratio": 0.07666072688224233,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 31,
+   "mean_reward": -0.34444333369237323,
+   "mean_bo_ratio": 0.08265816335411257,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 32,
+   "mean_reward": -0.2709410579600972,
+   "mean_bo_ratio": 0.11497960466475747,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 33,
+   "mean_reward": -0.2745856867183016,
+   "mean_bo_ratio": 0.08661565486805395,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 34,
+   "mean_reward": -0.29647427124976716,
+   "mean_bo_ratio": 0.09095670451468306,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 35,
+   "mean_reward": -0.36647078134830774,
+   "mean_bo_ratio": 0.11680286198663503,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 36,
+   "mean_reward": -0.2751132363068199,
+   "mean_bo_ratio": 0.18795375865003672,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 37,
+   "mean_reward": -0.3330987966676601,
+   "mean_bo_ratio": 0.07694540683897197,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 38,
+   "mean_reward": -0.2101049761963705,
+   "mean_bo_ratio": 0.07831141334439044,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 39,
+   "mean_reward": -0.3132255628798174,
+   "mean_bo_ratio": 0.07388838271890899,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 40,
+   "mean_reward": -0.2543831596182317,
+   "mean_bo_ratio": 0.07323956997146484,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 41,
+   "mean_reward": -0.1393343889600012,
+   "mean_bo_ratio": 0.07466842290777419,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 42,
+   "mean_reward": -0.30808974159672514,
+   "mean_bo_ratio": 0.11145875775690114,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 43,
+   "mean_reward": -0.25201263071930896,
+   "mean_bo_ratio": 0.0893872605276185,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 44,
+   "mean_reward": -0.2408751766412923,
+   "mean_bo_ratio": 0.0736258278011871,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 45,
+   "mean_reward": -0.36393873324611936,
+   "mean_bo_ratio": 0.0955559369482594,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 46,
+   "mean_reward": -0.22973399683276624,
+   "mean_bo_ratio": 0.08712936329814416,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 47,
+   "mean_reward": -0.11663362557518527,
+   "mean_bo_ratio": 0.07174060922411085,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 48,
+   "mean_reward": -0.36331662031235357,
+   "mean_bo_ratio": 0.10592845211862201,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 49,
+   "mean_reward": -0.16845339011917657,
+   "mean_bo_ratio": 0.07192997270885712,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 50,
+   "mean_reward": -0.19146361845492432,
+   "mean_bo_ratio": 0.11358236058108594,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 51,
+   "mean_reward": -0.4256548540847664,
+   "mean_bo_ratio": 0.10648035317620519,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 52,
+   "mean_reward": -0.12714353831153327,
+   "mean_bo_ratio": 0.08280105890334642,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 53,
+   "mean_reward": -0.3757453083292613,
+   "mean_bo_ratio": 0.13083596889239207,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 54,
+   "mean_reward": -0.33978411874091485,
+   "mean_bo_ratio": 0.07922091600928574,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 55,
+   "mean_reward": -0.32203915509584974,
+   "mean_bo_ratio": 0.10011800917529459,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 56,
+   "mean_reward": -0.3808162861274018,
+   "mean_bo_ratio": 0.08109333126790406,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 57,
+   "mean_reward": -0.3307605859654011,
+   "mean_bo_ratio": 0.08983024722706189,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 58,
+   "mean_reward": -0.32500607791332803,
+   "mean_bo_ratio": 0.11050695736102589,
+   "lambda": 0.0,
+   "eps": 0.01
+  },
+  {
+   "episode": 59,
+   "mean_reward": -0.34593871739212945,
+   "mean_bo_ratio": 0.19612965590541498,
+   "lambda": 0.0,
+   "eps": 0.01
+  }
+ ]
+}

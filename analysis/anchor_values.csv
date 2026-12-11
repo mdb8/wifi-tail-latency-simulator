@@ -1,0 +1,43 @@
+paper,source,series,n_stations,metric,value,note
+FC-MAPPO,Fig. 6,BEB (all 802.11ax),2,collision_rate_pct,11.3,read from published figure
+FC-MAPPO,Fig. 6,BEB (all 802.11ax),3,collision_rate_pct,18.6,read from published figure
+FC-MAPPO,Fig. 6,BEB (all 802.11ax),4,collision_rate_pct,25.5,read from published figure
+FC-MAPPO,Fig. 6,BEB (all 802.11ax),5,collision_rate_pct,29.5,read from published figure
+FC-MAPPO,Fig. 6,BEB (all 802.11ax),6,collision_rate_pct,33.3,read from published figure
+FC-MAPPO,Fig. 6,BEB (all 802.11ax),7,collision_rate_pct,35.7,read from published figure
+FC-MAPPO,Fig. 6,BEB (all 802.11ax),8,collision_rate_pct,37.4,read from published figure
+FC-MAPPO,Fig. 6,BEB (all 802.11ax),9,collision_rate_pct,39.4,read from published figure
+FC-MAPPO,Fig. 6,BEB (all 802.11ax),10,collision_rate_pct,40.1,read from published figure
+FC-MAPPO,Fig. 6,FC-MAPPO (all RL),2,collision_rate_pct,2.6,read from published figure
+FC-MAPPO,Fig. 6,FC-MAPPO (all RL),3,collision_rate_pct,10.3,read from published figure
+FC-MAPPO,Fig. 6,FC-MAPPO (all RL),4,collision_rate_pct,19.1,read from published figure
+FC-MAPPO,Fig. 6,FC-MAPPO (all RL),5,collision_rate_pct,24.8,read from published figure
+FC-MAPPO,Fig. 6,FC-MAPPO (all RL),6,collision_rate_pct,28.5,read from published figure
+FC-MAPPO,Fig. 6,FC-MAPPO (all RL),7,collision_rate_pct,30.7,read from published figure
+FC-MAPPO,Fig. 6,FC-MAPPO (all RL),8,collision_rate_pct,32.0,read from published figure
+FC-MAPPO,Fig. 6,FC-MAPPO (all RL),9,collision_rate_pct,33.2,read from published figure
+FC-MAPPO,Fig. 6,FC-MAPPO (all RL),10,collision_rate_pct,34.1,read from published figure
+FC-MAPPO,Fig. 6,Legacy BEB stations (half RL),2,collision_rate_pct,6.2,read from published figure
+FC-MAPPO,Fig. 6,Legacy BEB stations (half RL),4,collision_rate_pct,24.2,read from published figure
+FC-MAPPO,Fig. 6,Legacy BEB stations (half RL),6,collision_rate_pct,32.7,read from published figure
+FC-MAPPO,Fig. 6,Legacy BEB stations (half RL),8,collision_rate_pct,36.0,read from published figure
+FC-MAPPO,Fig. 6,Legacy BEB stations (half RL),10,collision_rate_pct,38.4,read from published figure
+FC-MAPPO,Fig. 6,FC-MAPPO stations (half RL),2,collision_rate_pct,6.3,read from published figure
+FC-MAPPO,Fig. 6,FC-MAPPO stations (half RL),4,collision_rate_pct,20.7,read from published figure
+FC-MAPPO,Fig. 6,FC-MAPPO stations (half RL),6,collision_rate_pct,30.1,read from published figure
+FC-MAPPO,Fig. 6,FC-MAPPO stations (half RL),8,collision_rate_pct,34.3,read from published figure
+FC-MAPPO,Fig. 6,FC-MAPPO stations (half RL),10,collision_rate_pct,36.5,read from published figure
+FC-MAPPO,Fig. 5,Legacy stations (half RL),4,throughput_change_pct,0,text: legacy throughput stays about 10 Mbps
+FC-MAPPO,Fig. 5,RL stations (half RL),4,throughput_change_pct,10,text: RL-enhanced stations gain 10%
+drlCW,Table III,CSMA/CA,4,delay_p95_s,0.10,exact table value (single BSS uplink)
+drlCW,Table III,drlCW,4,delay_p95_s,0.067,exact table value
+drlCW,Table III,CSMA/CA,3,delay_p95_s,0.11,exact table value
+drlCW,Table III,drlCW,3,delay_p95_s,0.059,exact table value
+drlCW,Table III,CSMA/CA,4,mpdu_loss,0.22,exact table value
+drlCW,Table III,drlCW,4,mpdu_loss,0.19,exact table value
+drlCW,Table III,CSMA/CA,3,mpdu_loss,0.38,exact table value
+drlCW,Table III,drlCW,3,mpdu_loss,0.27,exact table value
+drlCW,Table III,CSMA/CA,4,throughput_norm,0.73,exact table value
+drlCW,Table III,drlCW,4,throughput_norm,0.80,exact table value
+drlCW,Table III,CSMA/CA,3,throughput_norm,0.71,exact table value
+drlCW,Table III,drlCW,3,throughput_norm,0.73,exact table value
